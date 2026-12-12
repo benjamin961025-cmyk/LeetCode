@@ -5,3 +5,10 @@
 5            for j in range(i+1):
 6                Sum[i]+=nums[j]
 7        return Sum
+8'''
+9class Solution:
+10    def runningSum(self, nums):
+11        for i in range(1, len(nums)):
+12            nums[i] = nums[i] + nums[i - 1]
+13        return nums
+14'''
