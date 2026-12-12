@@ -7,40 +7,52 @@ import urllib.request
 ROOT = "."
 IGNORE_DIRS = {".git", ".github"}
 
+
 def load_difficulty_map() -> dict:
   diff_map = {}
   urls = [
-      "https://githubusercontent.com",
-      "https://leetcode.com",
+      "https://githubusercontent.com"
+      + "neenza/leetcode-problems/master/merged_problems.json",
+      "https://leetcode.com" + "/api/problems/all/",
   ]
   for url in urls:
     try:
       req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-      with urllib.request.urlopen(req, timeout=10) as resp:
+      with urllib.request.urlopen(req, timeout=15) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-        if isinstance(data, list):
-          for item in data:
-            qid = str(
-                item.get("questionFrontendId")
-                or item.get("frontendQuestionId")
-                or item.get("id")
-                or ""
-            )
-            diff = item.get("difficulty", "")
-            if qid and diff:
-              diff_map[qid] = str(diff).capitalize()
-        elif isinstance(data, dict) and "stat_status_pairs" in data:
+
+        if isinstance(data, dict) and "stat_status_pairs" in data:
           level_map = {1: "Easy", 2: "Medium", 3: "Hard"}
           for pair in data["stat_status_pairs"]:
             qid = str(pair.get("stat", {}).get("frontend_question_id", ""))
             lvl = pair.get("difficulty", {}).get("level")
             if qid and lvl in level_map:
               diff_map[qid] = level_map[lvl]
+        else:
+          items = (
+              data
+              if isinstance(data, list)
+              else data.get("questions", list(data.values()))
+          )
+          for item in items:
+            if not isinstance(item, dict):
+              continue
+            qid = str(
+                item.get("frontend_id")
+                or item.get("questionFrontendId")
+                or item.get("id")
+                or ""
+            )
+            diff = item.get("difficulty", "")
+            if qid and diff:
+              diff_map[qid] = str(diff).capitalize()
+
       if diff_map:
         return diff_map
     except Exception:
       continue
   return diff_map
+
 
 def detect_difficulty(
     problem_dir: str, problem_num: str, diff_map: dict
@@ -55,6 +67,7 @@ def detect_difficulty(
     if match:
       return match.group(1).capitalize()
   return "Unknown"
+
 
 def main():
   diff_map = load_difficulty_map()
@@ -124,6 +137,7 @@ def main():
 
   with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
+
 
 if __name__ == "__main__":
   main()
