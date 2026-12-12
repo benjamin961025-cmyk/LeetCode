@@ -7,48 +7,46 @@ import urllib.request
 ROOT = "."
 IGNORE_DIRS = {".git", ".github"}
 
+def load_difficulty_map() -> dict:
+  diff_map = {}
+  urls = [
+      "https://githubusercontent.com",
+      "https://leetcode.com",
+  ]
+  for url in urls:
+    try:
+      req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+      with urllib.request.urlopen(req, timeout=10) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+        if isinstance(data, list):
+          for item in data:
+            qid = str(
+                item.get("questionFrontendId")
+                or item.get("frontendQuestionId")
+                or item.get("id")
+                or ""
+            )
+            diff = item.get("difficulty", "")
+            if qid and diff:
+              diff_map[qid] = str(diff).capitalize()
+        elif isinstance(data, dict) and "stat_status_pairs" in data:
+          level_map = {1: "Easy", 2: "Medium", 3: "Hard"}
+          for pair in data["stat_status_pairs"]:
+            qid = str(pair.get("stat", {}).get("frontend_question_id", ""))
+            lvl = pair.get("difficulty", {}).get("level")
+            if qid and lvl in level_map:
+              diff_map[qid] = level_map[lvl]
+      if diff_map:
+        return diff_map
+    except Exception:
+      continue
+  return diff_map
 
-def fetch_difficulty_from_leetcode(problem_num: str) -> str:
-  try:
-    url = "https://leetcode.com"
-    query = {
-        "query": """
-            query problemsetQuestionList($filters: QuestionListFilterInput) {
-              problemsetQuestionList: questionList(
-                categorySlug: ""
-                limit: 10
-                skip: 0
-                filters: $filters
-              ) {
-                questions: data {
-                  frontendQuestionId: questionFrontendId
-                  difficulty
-                }
-              }
-            }
-            """,
-        "variables": {"filters": {"searchKeywords": problem_num}},
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(query).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "User-Agent": "Mozilla/5.0",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=5) as resp:
-      data = json.loads(resp.read().decode("utf-8"))
-      questions = data["data"]["problemsetQuestionList"]["questions"]
-      for q in questions:
-        if str(q["frontendQuestionId"]) == str(problem_num):
-          return q["difficulty"].capitalize()
-  except Exception:
-    pass
-  return "Unknown"
-
-
-def detect_difficulty(problem_dir: str, problem_num: str) -> str:
+def detect_difficulty(
+    problem_dir: str, problem_num: str, diff_map: dict
+) -> str:
+  if problem_num in diff_map:
+    return diff_map[problem_num]
   readme_path = os.path.join(problem_dir, "README.md")
   if os.path.exists(readme_path):
     with open(readme_path, "r", encoding="utf-8", errors="ignore") as f:
@@ -56,10 +54,10 @@ def detect_difficulty(problem_dir: str, problem_num: str) -> str:
     match = re.search(r"\b(Easy|Medium|Hard)\b", content, re.IGNORECASE)
     if match:
       return match.group(1).capitalize()
-  return fetch_difficulty_from_leetcode(problem_num)
-
+  return "Unknown"
 
 def main():
+  diff_map = load_difficulty_map()
   groups = {"Easy": [], "Medium": [], "Hard": [], "Unknown": []}
 
   for topic in sorted(os.listdir(ROOT)):
@@ -76,7 +74,7 @@ def main():
       num_val = int(num_match.group(1)) if num_match else 999999
       num_str = num_match.group(1) if num_match else "-"
 
-      diff = detect_difficulty(problem_path, num_str)
+      diff = detect_difficulty(problem_path, num_str, diff_map)
       encoded_link = (
           f"./{urllib.parse.quote(topic)}/{urllib.parse.quote(problem)}"
       )
@@ -126,7 +124,6 @@ def main():
 
   with open("README.md", "w", encoding="utf-8") as f:
     f.write("\n".join(lines))
-
 
 if __name__ == "__main__":
   main()
