@@ -1,0 +1,1 @@
+            a=i+1            if a%3==0 and a%5==0:                list.append(FizzBuzz)            elif a%3==0:                list.append(Fizz)            elif a%5==0:                list.append(Buzz)            else:                list.append(str(a))        return list        for i in range(n):        list=[]    def fizzBuzz(self, n: int) -> list[str]:class Solution:
