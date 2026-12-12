@@ -1,21 +1,16 @@
 # LeetCode 刷題紀錄
 
-**總題數：19** ｜ 🟢 Easy：**0** ｜ 🟡 Medium：**0** ｜ 🔴 Hard：**0**
+**總題數：19** ｜ 🟢 Easy：**14** ｜ 🟡 Medium：**5** ｜ 🔴 Hard：**0**
 
 ---
 
-## ⚪ 未分類 (19)
+## 🟢 Easy (14)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
 | 1 | [1. Two Sum](./01-Arrays-and-Hashing/1.%20Two%20Sum) | `01-Arrays-and-Hashing` |
-| 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
-| 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
-| 73 | [73. Set Matrix Zeroes](./01-Arrays-and-Hashing/73.%20Set%20Matrix%20Zeroes) | `01-Arrays-and-Hashing` |
 | 136 | [136. Single Number](./01-Arrays-and-Hashing/136.%20Single%20Number) | `01-Arrays-and-Hashing` |
 | 169 | [169. Majority Element](./01-Arrays-and-Hashing/169.%20Majority%20Element) | `01-Arrays-and-Hashing` |
-| 238 | [238. Product of Array Except Self](./01-Arrays-and-Hashing/238.%20Product%20of%20Array%20Except%20Self) | `01-Arrays-and-Hashing` |
-| 289 | [289. Game of Life](./01-Arrays-and-Hashing/289.%20Game%20of%20Life) | `01-Arrays-and-Hashing` |
 | 383 | [383. Ransom Note](./01-Arrays-and-Hashing/383.%20Ransom%20Note) | `01-Arrays-and-Hashing` |
 | 387 | [387. First Unique Character in a String](./01-Arrays-and-Hashing/387.%20First%20Unique%20Character%20in%20a%20String) | `01-Arrays-and-Hashing` |
 | 412 | [412. Fizz Buzz](./04-String-Manipulation/412.%20Fizz%20Buzz) | `04-String-Manipulation` |
@@ -27,4 +22,15 @@
 | 1672 | [1672. Richest Customer Wealth](./01-Arrays-and-Hashing/1672.%20Richest%20Customer%20Wealth) | `01-Arrays-and-Hashing` |
 | 1929 | [1929. Concatenation of Array](./01-Arrays-and-Hashing/1929.%20Concatenation%20of%20Array) | `01-Arrays-and-Hashing` |
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
+
+
+## 🟡 Medium (5)
+
+| 題號 | 題目 | 主題分類 |
+| :---: | :--- | :--- |
+| 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
+| 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
+| 73 | [73. Set Matrix Zeroes](./01-Arrays-and-Hashing/73.%20Set%20Matrix%20Zeroes) | `01-Arrays-and-Hashing` |
+| 238 | [238. Product of Array Except Self](./01-Arrays-and-Hashing/238.%20Product%20of%20Array%20Except%20Self) | `01-Arrays-and-Hashing` |
+| 289 | [289. Game of Life](./01-Arrays-and-Hashing/289.%20Game%20of%20Life) | `01-Arrays-and-Hashing` |
 
