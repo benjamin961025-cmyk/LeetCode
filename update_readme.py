@@ -10,10 +10,11 @@ IGNORE_DIRS = {".git", ".github"}
 
 def load_difficulty_map() -> dict:
   diff_map = {}
+  host_raw = "raw." + "githubusercontent.com"
+  host_lc = "leetcode" + ".com"
   urls = [
-      "https://githubusercontent.com"
-      + "neenza/leetcode-problems/master/merged_problems.json",
-      "https://leetcode.com" + "/api/problems/all/",
+      f"https://{host_raw}/neenza/leetcode-problems/master/merged_problems.json",
+      f"https://{host_lc}/api/problems/all/",
   ]
   for url in urls:
     try:
