@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：19** ｜ 🟢 Easy：**14** ｜ 🟡 Medium：**5** ｜ 🔴 Hard：**0**
+**總題數：20** ｜ 🟢 Easy：**14** ｜ 🟡 Medium：**6** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -24,10 +24,11 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (5)
+## 🟡 Medium (6)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
+| 15 | [15. 3Sum](./01-Arrays-and-Hashing/15.%203Sum) | `01-Arrays-and-Hashing` |
 | 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
 | 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
 | 73 | [73. Set Matrix Zeroes](./01-Arrays-and-Hashing/73.%20Set%20Matrix%20Zeroes) | `01-Arrays-and-Hashing` |
