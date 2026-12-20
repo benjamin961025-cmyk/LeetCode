@@ -1,14 +1,15 @@
 # LeetCode 刷題紀錄
 
-**總題數：20** ｜ 🟢 Easy：**14** ｜ 🟡 Medium：**6** ｜ 🔴 Hard：**0**
+**總題數：21** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**6** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (14)
+## 🟢 Easy (15)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
 | 1 | [1. Two Sum](./01-Arrays-and-Hashing/1.%20Two%20Sum) | `01-Arrays-and-Hashing` |
+| 125 | [125. Valid Palindrome](./02-Two-Pointers/125.%20Valid%20Palindrome) | `02-Two-Pointers` |
 | 136 | [136. Single Number](./01-Arrays-and-Hashing/136.%20Single%20Number) | `01-Arrays-and-Hashing` |
 | 169 | [169. Majority Element](./01-Arrays-and-Hashing/169.%20Majority%20Element) | `01-Arrays-and-Hashing` |
 | 383 | [383. Ransom Note](./01-Arrays-and-Hashing/383.%20Ransom%20Note) | `01-Arrays-and-Hashing` |
