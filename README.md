@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：23** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**7** ｜ 🔴 Hard：**0**
+**總題數：22** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**7** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -36,11 +36,4 @@
 | 167 | [167. Two Sum II - Input Array Is Sorted](./01-Arrays-and-Hashing/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | `01-Arrays-and-Hashing` |
 | 238 | [238. Product of Array Except Self](./01-Arrays-and-Hashing/238.%20Product%20of%20Array%20Except%20Self) | `01-Arrays-and-Hashing` |
 | 289 | [289. Game of Life](./01-Arrays-and-Hashing/289.%20Game%20of%20Life) | `01-Arrays-and-Hashing` |
-
-
-## ⚪ 未分類 (1)
-
-| 題號 | 題目 | 主題分類 |
-| :---: | :--- | :--- |
-| 0 | [0000. Two Sum Ii Input Array Is Sorted](./01-Arrays-and-Hashing/0000.%20Two%20Sum%20Ii%20Input%20Array%20Is%20Sorted) | `01-Arrays-and-Hashing` |
 
