@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：23** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**7** ｜ 🔴 Hard：**0**
+**總題數：23** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**8** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -25,10 +25,11 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (7)
+## 🟡 Medium (8)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
+| 11 | [11. Container With Most Water](./01-Arrays-and-Hashing/0000.%20Container%20With%20Most%20Water) | `01-Arrays-and-Hashing` |
 | 15 | [15. 3Sum](./01-Arrays-and-Hashing/15.%203Sum) | `01-Arrays-and-Hashing` |
 | 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
 | 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
@@ -36,11 +37,4 @@
 | 167 | [167. Two Sum II - Input Array Is Sorted](./01-Arrays-and-Hashing/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | `01-Arrays-and-Hashing` |
 | 238 | [238. Product of Array Except Self](./01-Arrays-and-Hashing/238.%20Product%20of%20Array%20Except%20Self) | `01-Arrays-and-Hashing` |
 | 289 | [289. Game of Life](./01-Arrays-and-Hashing/289.%20Game%20of%20Life) | `01-Arrays-and-Hashing` |
-
-
-## ⚪ 未分類 (1)
-
-| 題號 | 題目 | 主題分類 |
-| :---: | :--- | :--- |
-| 0 | [0000. Container With Most Water](./01-Arrays-and-Hashing/0000.%20Container%20With%20Most%20Water) | `01-Arrays-and-Hashing` |
 
