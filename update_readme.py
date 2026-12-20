@@ -8,8 +8,13 @@ ROOT = "."
 IGNORE_DIRS = {".git", ".github"}
 
 
-def load_difficulty_map() -> dict:
-  diff_map = {}
+def normalize_title(text: str) -> str:
+  return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def load_problem_maps() -> tuple[dict, dict]:
+  id_map = {}
+  title_map = {}
   host_raw = "raw." + "githubusercontent.com"
   host_lc = "leetcode" + ".com"
   urls = [
@@ -25,10 +30,15 @@ def load_difficulty_map() -> dict:
         if isinstance(data, dict) and "stat_status_pairs" in data:
           level_map = {1: "Easy", 2: "Medium", 3: "Hard"}
           for pair in data["stat_status_pairs"]:
-            qid = str(pair.get("stat", {}).get("frontend_question_id", ""))
+            stat = pair.get("stat", {})
+            qid = str(stat.get("frontend_question_id", ""))
+            title = stat.get("question__title", "")
             lvl = pair.get("difficulty", {}).get("level")
             if qid and lvl in level_map:
-              diff_map[qid] = level_map[lvl]
+              diff = level_map[lvl]
+              id_map[qid] = diff
+              if title:
+                title_map[normalize_title(title)] = (int(qid), diff)
         else:
           items = (
               data
@@ -44,34 +54,51 @@ def load_difficulty_map() -> dict:
                 or item.get("id")
                 or ""
             )
+            title = item.get("title") or item.get("problem_name") or ""
             diff = item.get("difficulty", "")
             if qid and diff:
-              diff_map[qid] = str(diff).capitalize()
+              diff_cap = str(diff).capitalize()
+              id_map[qid] = diff_cap
+              if title and qid.isdigit():
+                title_map[normalize_title(title)] = (int(qid), diff_cap)
 
-      if diff_map:
-        return diff_map
+      if id_map:
+        return id_map, title_map
     except Exception:
       continue
-  return diff_map
+  return id_map, title_map
 
 
-def detect_difficulty(
-    problem_dir: str, problem_num: str, diff_map: dict
-) -> str:
-  if problem_num in diff_map:
-    return diff_map[problem_num]
+def detect_info(
+    problem_dir: str,
+    problem_folder: str,
+    num_val: int,
+    num_str: str,
+    id_map: dict,
+    title_map: dict,
+) -> tuple[int, str]:
+  if num_val > 0 and num_str in id_map:
+    return num_val, id_map[num_str]
+
+  clean_name = re.sub(r"^\d+\.\s*", "", problem_folder)
+  norm = normalize_title(clean_name)
+  if norm in title_map:
+    real_id, diff = title_map[norm]
+    return (num_val if num_val > 0 else real_id), diff
+
   readme_path = os.path.join(problem_dir, "README.md")
   if os.path.exists(readme_path):
     with open(readme_path, "r", encoding="utf-8", errors="ignore") as f:
       content = f.read()
     match = re.search(r"\b(Easy|Medium|Hard)\b", content, re.IGNORECASE)
     if match:
-      return match.group(1).capitalize()
-  return "Unknown"
+      return num_val, match.group(1).capitalize()
+
+  return num_val, "Unknown"
 
 
 def main():
-  diff_map = load_difficulty_map()
+  id_map, title_map = load_problem_maps()
   groups = {"Easy": [], "Medium": [], "Hard": [], "Unknown": []}
 
   for topic in sorted(os.listdir(ROOT)):
@@ -85,17 +112,24 @@ def main():
         continue
 
       num_match = re.match(r"^(\d+)\.", problem)
-      num_val = int(num_match.group(1)) if num_match else 999999
-      num_str = num_match.group(1) if num_match else "-"
+      raw_num = int(num_match.group(1)) if num_match else 0
+      num_str = str(raw_num) if raw_num > 0 else "-"
 
-      diff = detect_difficulty(problem_path, num_str, diff_map)
+      final_num, diff = detect_info(
+          problem_path, problem, raw_num, num_str, id_map, title_map
+      )
       encoded_link = (
           f"./{urllib.parse.quote(topic)}/{urllib.parse.quote(problem)}"
       )
 
+      display_title = problem
+      if raw_num == 0 and final_num > 0:
+        clean_name = re.sub(r"^\d+\.\s*", "", problem)
+        display_title = f"{final_num}. {clean_name}"
+
       groups[diff].append({
-          "num": num_val,
-          "title": problem,
+          "num": final_num if final_num > 0 else 999999,
+          "title": display_title,
           "topic": topic,
           "link": encoded_link,
       })
