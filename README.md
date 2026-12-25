@@ -1,10 +1,10 @@
 # LeetCode 刷題紀錄
 
-**總題數：23** ｜ 🟢 Easy：**15** ｜ 🟡 Medium：**8** ｜ 🔴 Hard：**0**
+**總題數：24** ｜ 🟢 Easy：**16** ｜ 🟡 Medium：**8** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (15)
+## 🟢 Easy (16)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -15,6 +15,7 @@
 | 383 | [383. Ransom Note](./01-Arrays-and-Hashing/383.%20Ransom%20Note) | `01-Arrays-and-Hashing` |
 | 387 | [387. First Unique Character in a String](./01-Arrays-and-Hashing/387.%20First%20Unique%20Character%20in%20a%20String) | `01-Arrays-and-Hashing` |
 | 412 | [412. Fizz Buzz](./04-String-Manipulation/412.%20Fizz%20Buzz) | `04-String-Manipulation` |
+| 643 | [643. Maximum Average Subarray I](./01-Arrays-and-Hashing/643.%20Maximum%20Average%20Subarray%20I) | `01-Arrays-and-Hashing` |
 | 771 | [771. Jewels and Stones](./01-Arrays-and-Hashing/771.%20Jewels%20and%20Stones) | `01-Arrays-and-Hashing` |
 | 1108 | [1108. Defanging an IP Address](./04-String-Manipulation/1108.%20Defanging%20an%20IP%20Address) | `04-String-Manipulation` |
 | 1431 | [1431. Kids With the Greatest Number of Candies](./01-Arrays-and-Hashing/1431.%20Kids%20With%20the%20Greatest%20Number%20of%20Candies) | `01-Arrays-and-Hashing` |
