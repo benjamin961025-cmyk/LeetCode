@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：27** ｜ 🟢 Easy：**18** ｜ 🟡 Medium：**9** ｜ 🔴 Hard：**0**
+**總題數：28** ｜ 🟢 Easy：**18** ｜ 🟡 Medium：**10** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -28,10 +28,11 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (9)
+## 🟡 Medium (10)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
+| 3 | [3. Longest Substring Without Repeating Characters](./01-Arrays-and-Hashing/3.%20Longest%20Substring%20Without%20Repeating%20Characters) | `01-Arrays-and-Hashing` |
 | 11 | [11. Container With Most Water](./01-Arrays-and-Hashing/0000.%20Container%20With%20Most%20Water) | `01-Arrays-and-Hashing` |
 | 15 | [15. 3Sum](./01-Arrays-and-Hashing/15.%203Sum) | `01-Arrays-and-Hashing` |
 | 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
