@@ -1,0 +1,1 @@
+    def pop(self) -> None:        self.stack.append((value,mini))            mini=min(self.stack[-1][1],value)        else:            mini=value        if len(self.stack)==0:    def push(self, value: int) -> None:        self.stack=[]    def __init__(self):class MinStack:
