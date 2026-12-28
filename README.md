@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：31** ｜ 🟢 Easy：**19** ｜ 🟡 Medium：**12** ｜ 🔴 Hard：**0**
+**總題數：32** ｜ 🟢 Easy：**19** ｜ 🟡 Medium：**13** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -29,7 +29,7 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (12)
+## 🟡 Medium (13)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -39,6 +39,7 @@
 | 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
 | 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
 | 73 | [73. Set Matrix Zeroes](./01-Arrays-and-Hashing/73.%20Set%20Matrix%20Zeroes) | `01-Arrays-and-Hashing` |
+| 150 | [150. Evaluate Reverse Polish Notation](./01-Arrays-and-Hashing/150.%20Evaluate%20Reverse%20Polish%20Notation) | `01-Arrays-and-Hashing` |
 | 155 | [155. Min Stack](./03-Stack-and-Queue/155.%20Min%20Stack) | `03-Stack-and-Queue` |
 | 167 | [167. Two Sum II - Input Array Is Sorted](./01-Arrays-and-Hashing/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | `01-Arrays-and-Hashing` |
 | 209 | [209. Minimum Size Subarray Sum](./01-Arrays-and-Hashing/209.%20Minimum%20Size%20Subarray%20Sum) | `01-Arrays-and-Hashing` |
