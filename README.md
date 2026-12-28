@@ -1,10 +1,10 @@
 # LeetCode 刷題紀錄
 
-**總題數：33** ｜ 🟢 Easy：**19** ｜ 🟡 Medium：**14** ｜ 🔴 Hard：**0**
+**總題數：34** ｜ 🟢 Easy：**20** ｜ 🟡 Medium：**14** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (19)
+## 🟢 Easy (20)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -13,6 +13,7 @@
 | 125 | [125. Valid Palindrome](./02-Two-Pointers/125.%20Valid%20Palindrome) | `02-Two-Pointers` |
 | 136 | [136. Single Number](./01-Arrays-and-Hashing/136.%20Single%20Number) | `01-Arrays-and-Hashing` |
 | 169 | [169. Majority Element](./01-Arrays-and-Hashing/169.%20Majority%20Element) | `01-Arrays-and-Hashing` |
+| 232 | [232. Implement Queue using Stacks](./03-Stack-and-Queue/232.%20Implement%20Queue%20using%20Stacks) | `03-Stack-and-Queue` |
 | 242 | [242. Valid Anagram](./01-Arrays-and-Hashing/242.%20Valid%20Anagram) | `01-Arrays-and-Hashing` |
 | 344 | [344. Reverse String](./02-Two-Pointers/0000.%20Reverse%20String) | `02-Two-Pointers` |
 | 383 | [383. Ransom Note](./01-Arrays-and-Hashing/383.%20Ransom%20Note) | `01-Arrays-and-Hashing` |
