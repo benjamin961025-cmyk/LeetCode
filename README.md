@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：39** ｜ 🟢 Easy：**25** ｜ 🟡 Medium：**14** ｜ 🔴 Hard：**0**
+**總題數：40** ｜ 🟢 Easy：**25** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -35,13 +35,14 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (14)
+## 🟡 Medium (15)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
 | 3 | [3. Longest Substring Without Repeating Characters](./01-Arrays-and-Hashing/3.%20Longest%20Substring%20Without%20Repeating%20Characters) | `01-Arrays-and-Hashing` |
 | 11 | [11. Container With Most Water](./01-Arrays-and-Hashing/0000.%20Container%20With%20Most%20Water) | `01-Arrays-and-Hashing` |
 | 15 | [15. 3Sum](./01-Arrays-and-Hashing/15.%203Sum) | `01-Arrays-and-Hashing` |
+| 34 | [34. Find First and Last Position of Element in Sorted Array](./01-Arrays-and-Hashing/34.%20Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array) | `01-Arrays-and-Hashing` |
 | 48 | [48. Rotate Image](./01-Arrays-and-Hashing/48.%20Rotate%20Image) | `01-Arrays-and-Hashing` |
 | 54 | [54. Spiral Matrix](./01-Arrays-and-Hashing/54.%20Spiral%20Matrix) | `01-Arrays-and-Hashing` |
 | 73 | [73. Set Matrix Zeroes](./01-Arrays-and-Hashing/73.%20Set%20Matrix%20Zeroes) | `01-Arrays-and-Hashing` |
