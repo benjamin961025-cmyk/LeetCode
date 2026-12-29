@@ -1,15 +1,16 @@
 # LeetCode 刷題紀錄
 
-**總題數：41** ｜ 🟢 Easy：**26** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
+**總題數：42** ｜ 🟢 Easy：**27** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (26)
+## 🟢 Easy (27)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
 | 1 | [1. Two Sum](./01-Arrays-and-Hashing/1.%20Two%20Sum) | `01-Arrays-and-Hashing` |
 | 20 | [20. Valid Parentheses](./03-Stack-and-Queue/20.%20Valid%20Parentheses) | `03-Stack-and-Queue` |
+| 21 | [21. Merge Two Sorted Lists](./08-Linked-List/21.%20Merge%20Two%20Sorted%20Lists) | `08-Linked-List` |
 | 35 | [35. Search Insert Position](./01-Arrays-and-Hashing/35.%20Search%20Insert%20Position) | `01-Arrays-and-Hashing` |
 | 69 | [69. Sqrtx](./05-Sorting-and-Searching/0000.%20Sqrtx) | `05-Sorting-and-Searching` |
 | 125 | [125. Valid Palindrome](./02-Two-Pointers/125.%20Valid%20Palindrome) | `02-Two-Pointers` |
