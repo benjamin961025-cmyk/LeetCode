@@ -1,10 +1,10 @@
 # LeetCode 刷題紀錄
 
-**總題數：44** ｜ 🟢 Easy：**28** ｜ 🟡 Medium：**16** ｜ 🔴 Hard：**0**
+**總題數：45** ｜ 🟢 Easy：**29** ｜ 🟡 Medium：**16** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (28)
+## 🟢 Easy (29)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -16,6 +16,7 @@
 | 83 | [83. Remove Duplicates from Sorted List](./08-Linked-List/83.%20Remove%20Duplicates%20from%20Sorted%20List) | `08-Linked-List` |
 | 125 | [125. Valid Palindrome](./02-Two-Pointers/125.%20Valid%20Palindrome) | `02-Two-Pointers` |
 | 136 | [136. Single Number](./01-Arrays-and-Hashing/136.%20Single%20Number) | `01-Arrays-and-Hashing` |
+| 141 | [141. Linked List Cycle](./01-Arrays-and-Hashing/141.%20Linked%20List%20Cycle) | `01-Arrays-and-Hashing` |
 | 169 | [169. Majority Element](./01-Arrays-and-Hashing/169.%20Majority%20Element) | `01-Arrays-and-Hashing` |
 | 206 | [206. Reverse Linked List](./08-Linked-List/206.%20Reverse%20Linked%20List) | `08-Linked-List` |
 | 232 | [232. Implement Queue using Stacks](./03-Stack-and-Queue/232.%20Implement%20Queue%20using%20Stacks) | `03-Stack-and-Queue` |
