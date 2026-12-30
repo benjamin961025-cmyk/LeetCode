@@ -1,10 +1,10 @@
 # LeetCode 刷題紀錄
 
-**總題數：42** ｜ 🟢 Easy：**27** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
+**總題數：43** ｜ 🟢 Easy：**28** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (27)
+## 🟢 Easy (28)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -13,6 +13,7 @@
 | 21 | [21. Merge Two Sorted Lists](./08-Linked-List/21.%20Merge%20Two%20Sorted%20Lists) | `08-Linked-List` |
 | 35 | [35. Search Insert Position](./01-Arrays-and-Hashing/35.%20Search%20Insert%20Position) | `01-Arrays-and-Hashing` |
 | 69 | [69. Sqrtx](./05-Sorting-and-Searching/0000.%20Sqrtx) | `05-Sorting-and-Searching` |
+| 83 | [83. Remove Duplicates from Sorted List](./08-Linked-List/83.%20Remove%20Duplicates%20from%20Sorted%20List) | `08-Linked-List` |
 | 125 | [125. Valid Palindrome](./02-Two-Pointers/125.%20Valid%20Palindrome) | `02-Two-Pointers` |
 | 136 | [136. Single Number](./01-Arrays-and-Hashing/136.%20Single%20Number) | `01-Arrays-and-Hashing` |
 | 169 | [169. Majority Element](./01-Arrays-and-Hashing/169.%20Majority%20Element) | `01-Arrays-and-Hashing` |
