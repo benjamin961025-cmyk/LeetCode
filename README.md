@@ -1,10 +1,10 @@
 # LeetCode 刷題紀錄
 
-**總題數：45** ｜ 🟢 Easy：**29** ｜ 🟡 Medium：**16** ｜ 🔴 Hard：**0**
+**總題數：46** ｜ 🟢 Easy：**30** ｜ 🟡 Medium：**16** ｜ 🔴 Hard：**0**
 
 ---
 
-## 🟢 Easy (29)
+## 🟢 Easy (30)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -30,6 +30,7 @@
 | 643 | [643. Maximum Average Subarray I](./01-Arrays-and-Hashing/643.%20Maximum%20Average%20Subarray%20I) | `01-Arrays-and-Hashing` |
 | 704 | [704. Binary Search](./01-Arrays-and-Hashing/704.%20Binary%20Search) | `01-Arrays-and-Hashing` |
 | 771 | [771. Jewels and Stones](./01-Arrays-and-Hashing/771.%20Jewels%20and%20Stones) | `01-Arrays-and-Hashing` |
+| 876 | [876. Middle of the Linked List](./02-Two-Pointers/876.%20Middle%20of%20the%20Linked%20List) | `02-Two-Pointers` |
 | 1108 | [1108. Defanging an IP Address](./04-String-Manipulation/1108.%20Defanging%20an%20IP%20Address) | `04-String-Manipulation` |
 | 1431 | [1431. Kids With the Greatest Number of Candies](./01-Arrays-and-Hashing/1431.%20Kids%20With%20the%20Greatest%20Number%20of%20Candies) | `01-Arrays-and-Hashing` |
 | 1480 | [1480. Running Sum of 1d Array](./01-Arrays-and-Hashing/1480.%20Running%20Sum%20of%201d%20Array) | `01-Arrays-and-Hashing` |
