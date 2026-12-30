@@ -1,6 +1,6 @@
 # LeetCode 刷題紀錄
 
-**總題數：43** ｜ 🟢 Easy：**28** ｜ 🟡 Medium：**15** ｜ 🔴 Hard：**0**
+**總題數：44** ｜ 🟢 Easy：**28** ｜ 🟡 Medium：**16** ｜ 🔴 Hard：**0**
 
 ---
 
@@ -38,7 +38,7 @@
 | 2011 | [2011. Final Value of Variable After Performing Operations](./01-Arrays-and-Hashing/2011.%20Final%20Value%20of%20Variable%20After%20Performing%20Operations) | `01-Arrays-and-Hashing` |
 
 
-## 🟡 Medium (15)
+## 🟡 Medium (16)
 
 | 題號 | 題目 | 主題分類 |
 | :---: | :--- | :--- |
@@ -55,6 +55,7 @@
 | 209 | [209. Minimum Size Subarray Sum](./01-Arrays-and-Hashing/209.%20Minimum%20Size%20Subarray%20Sum) | `01-Arrays-and-Hashing` |
 | 238 | [238. Product of Array Except Self](./01-Arrays-and-Hashing/238.%20Product%20of%20Array%20Except%20Self) | `01-Arrays-and-Hashing` |
 | 289 | [289. Game of Life](./01-Arrays-and-Hashing/289.%20Game%20of%20Life) | `01-Arrays-and-Hashing` |
+| 328 | [328. Odd Even Linked List](./08-Linked-List/328.%20Odd%20Even%20Linked%20List) | `08-Linked-List` |
 | 739 | [739. Daily Temperatures](./01-Arrays-and-Hashing/739.%20Daily%20Temperatures) | `01-Arrays-and-Hashing` |
 | 1004 | [1004. Max Consecutive Ones III](./01-Arrays-and-Hashing/1004.%20Max%20Consecutive%20Ones%20III) | `01-Arrays-and-Hashing` |
 
